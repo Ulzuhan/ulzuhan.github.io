@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rosario con voz · Faro de Fe / Spoken Rosary · Beacon of Faith</title>
+  <meta name="description" content="Cómo iniciar, pausar y detener una decena con voz en Android. How to play, pause and stop a spoken decade on Android.">
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; color: #2b2721; background: #fcfaf4; font: 1rem/1.55 system-ui, sans-serif }
+    main { max-width: 960px; margin: auto; padding: 1.25rem clamp(1rem,4vw,2.75rem) }
+    header,footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-block: .75rem }
+    a,small { color: #71501a; text-underline-offset: .23em }
+    a:focus-visible { outline: 3px solid #77571d; outline-offset: 4px }
+    .layout { display: grid; grid-template-columns: minmax(240px, 37%) 1fr; gap: clamp(1.5rem,5vw,4rem); align-items: start; padding-block: 1.5rem; border-block: 1px solid #ddd2bb }
+    video { width: 100%; display: block; aspect-ratio: 9/16; border-radius: .85rem; background: #1c1914 }
+    h1,h2 { font: 500 clamp(1.65rem,3.6vw,2.2rem)/1.2 Georgia,serif; margin: 0 0 .5rem }
+    ol { padding-left: 1.3rem; margin-block: .75rem }
+    li { padding: .17rem 0 .17rem .3rem }
+    li::marker { color: #71501a; font-weight: 600 }
+    section+section { border-top: 1px solid #ddd2bb; margin-top: 1.4rem; padding-top: 1.4rem }
+    @media(max-width:660px){.layout { grid-template-columns: 1fr } video {max-width: min(310px,36vh); margin: auto}}
+  </style>
+</head>
+<body><main>
+  <header><strong>Faro de Fe · Beacon of Faith</strong><a href="#en" lang="en">English instructions</a></header>
+  <div class="layout">
+    <video controls playsinline preload="metadata" width="720" height="1280" aria-describedby="es en">
+      <source src="rosary-demo.mp4" type="video/mp4">
+      <a href="rosary-demo.mp4">Abrir vídeo MP4 · Open video</a>
+    </video>
+    <div>
+      <section id="es">
+        <h1>Una decena con voz</h1>
+        <small>Android · Demostración sin sonido · 38 segundos</small>
+        <ol>
+          <li>En <strong>Orar</strong>, abre <strong>Faro de Fe Plus</strong> y pulsa <strong>Probar una decena gratis</strong>.</li>
+          <li>Pulsa <strong>Reproducir</strong>. Necesitas una voz sin conexión instalada en Android en el idioma de la app.</li>
+          <li>Vuelve a la pantalla de inicio de Android. Desliza hacia abajo y verás cómo la oración pasa del anuncio del misterio al Padrenuestro.</li>
+          <li>Pausa o reanuda desde el panel. Toca el título para volver a Faro y pulsa <strong>Detener</strong> para guardar tu lugar.</li>
+        </ol>
+      </section>
+      <section id="en" lang="en">
+        <h2>A spoken decade</h2>
+        <small>Android · Silent demonstration · 38 seconds</small>
+        <ol>
+          <li>In <strong>Pray</strong>, open <strong>Beacon of Faith Plus</strong> and tap <strong>Try one decade for free</strong>.</li>
+          <li>Tap <strong>Play</strong>. You need an offline Android voice installed in the app language.</li>
+          <li>Go to the Android home screen and swipe down. The media panel advances from the mystery announcement to the Our Father.</li>
+          <li>Pause or resume in the panel. Tap the title to return to the app, then tap <strong>Stop</strong> to keep your place.</li>
+        </ol>
+      </section>
+    </div>
+  </div>
+  <footer><a href="rosary-demo.mp4">Abrir MP4 · Open video</a><a href="privacy.html">Privacidad · Privacy</a><a href="terms.html">Términos · Terms</a></footer>
+</main></body></html>
